@@ -1,1 +1,1 @@
-User stories, backlog creation: [User Stories](https://github.com/BuduroesBianca/FitnessApp/wiki/User-Stories), Backlog-ul se poate vedea aici.
+User stories, backlog creation: [User Stories](https://github.com/BuduroesBianca/FitnessApp/wiki/User-Stories), Backlog-ul se poate vedea [aici](https://github.com/BuduroesBianca/FitnessApp/projects/1)
