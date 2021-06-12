@@ -1,0 +1,1 @@
+![Diagram](https://github.com/BuduroesBianca/FitnessApp/blob/master/Imagini/FitnessAppDesign.jpeg)
