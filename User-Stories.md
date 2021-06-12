@@ -1,5 +1,7 @@
 1. As a user, I want to have the option to registrate in the FitnessApp platform.
+
 1. As a user, I want to log in in the FitnessApp platform and have my personal account.
+
 1. As a user, after logging in I want to be redirected to a home page which presents the app and have a button that redirects me to the quiz.
 1. As a user, I want to introduce my data through the quiz in order to make a more personalised profile.
 1. As a user, I want to have the option to go to the previous question in the quiz and change my answer.
